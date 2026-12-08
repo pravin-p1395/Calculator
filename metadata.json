@@ -1,0 +1,6 @@
+{
+  "name": "Zyndx Calculator",
+  "description": "Smart Tools & Indian Currency Note Calculator with 22 offline calculators, unit converters, and local history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

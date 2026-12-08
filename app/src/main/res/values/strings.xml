@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zyndx Calculator</string>
+    <string name="brand_header_top">Smart Tools</string>
+    <string name="brand_header_main">Calculator</string>
+    <string name="brand_tagline">Calculate • Convert • Analyze • More</string>
+    <string name="developer_credit">App Development by Pravin P</string>
+    <string name="developer_telegram_url">https://t.me/zyndx</string>
+    <string name="developer_email">gk536549@gmail.com</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_more">More</string>
+    <string name="nav_about">About</string>
+    <string name="action_copy">Copy Result</string>
+    <string name="action_share">Share Result</string>
+    <string name="action_clear_all">Clear All</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_save_history">Save to History</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="saved_to_history">Saved to history</string>
+</resources>
